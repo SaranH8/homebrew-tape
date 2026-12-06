@@ -1,6 +1,6 @@
 cask "tape" do
-  version "1.8.4"
-  sha256 "9ba3e37e6ea09e4f3c0e52cb06be2e373096a9ed64adc88fb98858ded5cfd4ea"
+  version "1.8.5"
+  sha256 "f5293a117271182683453fb81bc01abea45663580bb1f71a90a7273bfe206ce8"
 
   url "https://github.com/SaranH8/homebrew-tape/releases/download/v#{version}/TAPE-v#{version}.dmg"
   name "TAPE"
